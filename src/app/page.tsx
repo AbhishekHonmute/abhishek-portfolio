@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Experience from "./components/Experience";
 
 export default function Home() {
   return (
@@ -9,35 +10,7 @@ export default function Home() {
 
       <Hero />
 
-      {/* Experience */}
-      <section
-        id="experience"
-        className="mx-auto max-w-6xl px-6 py-32"
-      >
-        <p className="text-sm font-medium text-zinc-500">
-          EXPERIENCE
-        </p>
-
-        <h2 className="mt-4 text-3xl font-semibold">
-          Building production systems.
-        </h2>
-
-        <div className="mt-12 border-t border-zinc-800 pt-8">
-          <p className="text-xl font-medium">
-            Citi
-          </p>
-
-          <p className="mt-2 text-zinc-400">
-            Technology Analyst C10 · Aug 2023 – Present
-          </p>
-
-          <p className="mt-6 max-w-3xl leading-8 text-zinc-400">
-            Backend engineering across Java, Spring Boot, microservices,
-            messaging systems, database optimization and production
-            modernization.
-          </p>
-        </div>
-      </section>
+      <Experience />
 
       {/* Projects */}
       <section
