@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Experience from "./components/Experience";
+import Projects from "./components/Projects";
 
 export default function Home() {
   return (
@@ -12,45 +13,7 @@ export default function Home() {
 
       <Experience />
 
-      {/* Projects */}
-      <section
-        id="projects"
-        className="mx-auto max-w-6xl px-6 py-32"
-      >
-        <p className="text-sm font-medium text-zinc-500">
-          SELECTED WORK
-        </p>
-
-        <h2 className="mt-4 text-3xl font-semibold">
-          Projects & engineering experiments.
-        </h2>
-
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
-
-          <div className="rounded-xl border border-zinc-800 p-8">
-            <p className="text-xl font-medium">
-              Modern Java Thread Pools
-            </p>
-
-            <p className="mt-4 leading-7 text-zinc-400">
-              Exploring Java concurrency, executor frameworks and
-              virtual threads in Java 21.
-            </p>
-          </div>
-
-          <div className="rounded-xl border border-zinc-800 p-8">
-            <p className="text-xl font-medium">
-              Distributed Reminder System
-            </p>
-
-            <p className="mt-4 leading-7 text-zinc-400">
-              Event-driven reminder architecture using Kafka,
-              workers and fault-tolerant processing.
-            </p>
-          </div>
-
-        </div>
-      </section>
+      <Projects />
 
       {/* Skills */}
       <section
