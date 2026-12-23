@@ -1,12 +1,6 @@
 import Link from "next/link";
 import type { Project } from "../data/projects";
 
-export function generateStaticParams() {
-  return projects.map((project) => ({
-    slug: project.slug,
-  }));
-}
-
 type ProjectCardProps = {
   project: Project;
 };
