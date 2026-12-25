@@ -33,9 +33,9 @@ export default function Hero() {
 
         {/* Description */}
         <p className="mt-8 max-w-2xl text-lg leading-8 text-zinc-400">
-          I build and modernize production backend systems using Java,
-          Spring Boot, microservices and distributed technologies,
-          with a focus on reliability, performance and clean architecture.
+          Software Development Engineer at Citi with 4 years building
+          Spring Boot microservices. I focus on distributed systems,
+          cloud platforms, and high-performance backend applications.
         </p>
 
         {/* Technology tags */}
@@ -44,8 +44,8 @@ export default function Hero() {
             "Java",
             "Spring Boot",
             "Kafka",
-            "Microservices",
-            "AWS",
+            "Kubernetes",
+            "Oracle",
           ].map((technology) => (
             <span
               key={technology}
@@ -106,7 +106,7 @@ export default function Hero() {
         </div>
         <div className="mt-24 border-t border-zinc-900 pt-6">
             <p className="text-xs uppercase tracking-[0.2em] text-zinc-600">
-                Java · Spring Boot · Distributed Systems · Cloud
+                Java · Spring Boot · Kafka · Kubernetes · Oracle
             </p>
         </div>
 

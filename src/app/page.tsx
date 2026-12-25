@@ -31,17 +31,25 @@ export default function Home() {
         <div className="mt-10 flex flex-wrap gap-3">
           {[
             "Java",
-            "Spring Boot",
-            "Kafka",
-            "Microservices",
-            "Hibernate",
-            "Oracle",
-            "AWS",
-            "Docker",
-            "OpenShift",
             "SQL",
-            "System Design",
-            "DSA",
+            "Spring Boot",
+            "Spring Integration",
+            "Hibernate",
+            "Kafka",
+            "JUnit",
+            "Mockito",
+            "Oracle SQL",
+            "PostgreSQL",
+            "Redis",
+            "MongoDB",
+            "Docker",
+            "Kubernetes",
+            "OpenShift",
+            "Jenkins",
+            "Splunk",
+            "Linux",
+            "Maven",
+            "Gradle",
           ].map((skill) => (
             <span
               key={skill}
@@ -71,12 +79,18 @@ export default function Home() {
           or interesting technical problems?
         </p>
 
-        <div className="mt-8">
+        <div className="mt-8 flex flex-col gap-3 text-white">
           <a
             href="mailto:honmuteabhishek@gmail.com"
-            className="text-white underline underline-offset-4"
+            className="underline underline-offset-4"
           >
             honmuteabhishek@gmail.com
+          </a>
+          <a
+            href="tel:+919370849609"
+            className="underline underline-offset-4"
+          >
+            +91 9370849609
           </a>
         </div>
       </section>

@@ -15,6 +15,68 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "whatsnxt",
+    title: "WhatsNXT",
+    description:
+      "A browser extension for personalized autocomplete, auto-reply, and emotion detection across WhatsApp, Instagram, LinkedIn, and Facebook.",
+    technologies: [
+      "Browser Extension",
+      "DistilGPT-2",
+      "Machine Learning",
+      "NLP",
+    ],
+    category: "AI / Product",
+    featured: true,
+    details: {
+      overview:
+        "WhatsNXT is an AI-powered browser extension that assists replies on WhatsApp, Instagram, LinkedIn, and Facebook with personalized autocomplete, auto-reply, and emotion detection.",
+
+      problem:
+        "Writing across chat products is repetitive, and generic suggestions ignore a person's own phrasing and the tone of the conversation.",
+
+      approach:
+        "The extension fine-tunes DistilGPT-2 on chat history for auto-reply, builds word completion with N-grams and edit distance over the Brown corpus, and compares SVM, Naïve Bayes, and Logistic Regression for emotion detection.",
+
+      takeaways: [
+        "Personal chat history is a better source for reply suggestions than a generic language model alone.",
+        "N-gram completion with edit distance covers fast word-level autocomplete without a large model.",
+        "Emotion detection was evaluated across SVM, Naïve Bayes, and Logistic Regression rather than assumed from a single classifier.",
+      ],
+    },
+  },
+
+  {
+    slug: "python-http-server",
+    title: "HTTP Server in Python",
+    description:
+      "A multi-threaded HTTP server built with Python sockets, supporting common methods plus caching, authentication, and authorization.",
+    technologies: [
+      "Python",
+      "Sockets",
+      "HTTP",
+      "Multithreading",
+    ],
+    category: "Systems",
+    featured: true,
+    details: {
+      overview:
+        "A from-scratch HTTP server that handles concurrent connections with Python sockets and threads, and implements the core of an application server rather than wrapping a framework.",
+
+      problem:
+        "Framework servers hide how requests are parsed, dispatched, and protected. Building the protocol layer makes those tradeoffs explicit.",
+
+      approach:
+        "The server accepts connections on sockets, serves GET, POST, PUT, DELETE, and HEAD, and adds caching plus authentication and authorization on top of the request path.",
+
+      takeaways: [
+        "Socket programming makes connection handling, parsing, and response writing visible.",
+        "A thread per connection is a straightforward way to serve concurrent HTTP requests.",
+        "Caching and auth belong in the request path once the basic methods work.",
+      ],
+    },
+  },
+
 {
   slug: "modern-java-thread-pools",
   title: "Modern Java Thread Pools",
